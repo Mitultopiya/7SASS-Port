@@ -1,8 +1,8 @@
-# 📦 ToolsHub – All-In-One Online Utility Platform
+# 📦 7Ai – All-In-One Online Utility Platform
 
 ToolsHub is a modern **multi-tool SaaS platform** offering high-performance utilities for PDFs, images, AI text, social media downloaders, and developer tools — built with **Next.js 14**, **Node.js**, **Sharp**, **Cloudflare**, and scalable API-driven architecture.
 
-> 🚀 Designed and built end-to-end by **Lasisi Ibrahim Pelumi**, Full-Stack Engineer & Automation Developer.
+> 🚀 Designed and built end-to-end by **Mitul Topiya**, Full-Stack Engineer & Automation Developer.
 
 ---
 
@@ -80,7 +80,7 @@ toolshub/
 ### 1️⃣ Clone the Repository
 
 ```txt
-git clone https://github.com/ibrahimpelumi6142/toolshub.git
+git remote add origin https://github.com/Mitultopiya/7SASS-Port.git
 cd toolshub
 ```
 
@@ -180,11 +180,11 @@ npm run test
 ---
 
 ## 👨‍💻 Author
-- Lasisi Ibrahim Pelumi
+- Mitul Topiya
 - Full-Stack Engineer • SaaS Developer • Automation Specialist
-- 📍 Sheffield, UK
-- GitHub: https://github.com/ibrahimpelumi6142
-- Email: ibrahimpelumi6142@gmail.com
+- 📍 Ahmedabad
+- GitHub: https://github.com/Mitultopiya
+- Email: work.mitultopiya@gmail.com
 
 ---
 
@@ -220,17 +220,11 @@ npm run test
 - Implemented API architecture
 
 ---
-
-## 🚀 **Live ToolsHub Platform:**  
-
-👉 https://onlinequicktools.com
-
----
   
 ## 📜 LICENSE (MIT)
 
 ### MIT License
 
 - Copyright (c)
-- 2025 Lasisi Ibrahim Pelumi
+- 2026 Mitul Topiya
 - Permission is hereby granted, free of charge, to any person obtaining a copy...
